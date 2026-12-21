@@ -13,7 +13,7 @@ git clone https://github.com/MTASolutions/mta-pr-orchestrator-skill.git \
 
 ## Uso
 
-Abra o Codex no workspace da entrega e identifique o repositório, o PR e o autor. Use uma conversa para cada PR.
+Abra o Codex no workspace da entrega e identifique o repositório, o PR e o autor. Use a mesma conversa de Orquestração por três ou quatro PRs. Após `/new`, envie `Orquestração` para registrar o novo destino no lote.
 
 ```text
 $pr-orchestrator Consolide o Review e o QA do PR 42. O que impede o merge e quem deve agir agora?
